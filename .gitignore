@@ -1,0 +1,51 @@
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Training artifacts and unsafe serialized objects
+runs/
+checkpoints/
+checkpoint-*
+best_genome*
+*.pkl
+*.pickle
+*.tmp
+*.bak
+*.log
+*.zip
+*.tar.gz
+settings.json
+history.csv
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# External game and browser assets (not distributed here)
+chrome-dino-game/
+node_modules/
+playwright-report/
+test-results/
